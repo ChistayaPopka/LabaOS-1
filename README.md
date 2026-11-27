@@ -4,7 +4,7 @@
 
 ## Подготовка среды
 
-- Windows. Установить Git for Windows и MSYS2 по пути `C:\msys64`. После обновления MSYS2 командой `pacman -Syu` установить в терминале UCRT64 пакеты `mingw-w64-ucrt-x86_64-toolchain` и `mingw-w64-ucrt-x86_64-cmake` командой `pacman -S --needed`. Добавить `C:\msys64\ucrt64\bin` в `PATH`. Проверить в новом окне `cmd`, что `where gcc` первым показывает GCC из UCRT64. Клонировать проект в каталог без пробелов и кириллицы в пути, например `C:\work\os-lab1`.
+- Windows. Установить Git for Windows и MSYS2 по пути `C:\msys64`. В терминале UCRT64 обновить MSYS2 командой `pacman -Syu`, затем установить инструменты командой `pacman -S --needed mingw-w64-ucrt-x86_64-toolchain mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-make`. Последний пакет даёт `mingw32-make` для генератора CMake `MinGW Makefiles`. Добавить `C:\msys64\ucrt64\bin` в `PATH`. Проверить в новом окне `cmd`, что `where gcc` первым показывает GCC из UCRT64. Клонировать проект в каталог без пробелов и кириллицы в пути, например `C:\work\os-lab1`.
 - Ubuntu. Установить инструменты командами `sudo apt update` и `sudo apt install -y build-essential gdb cmake git`.
 - На обеих системах. Проверить `gcc --version`, `cmake --version`, `git --version` и `gdb --version`. Установить VS Code с расширением C/C++ и открыть папку проекта.
 
